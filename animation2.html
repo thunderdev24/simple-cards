@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        *{
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        }
+        body{
+            background-color: black;
+        }
+        .container{
+            display: flex;
+            align-items: center;
+            /* border: 2px solid black; */
+            width: 100%;
+        }
+        ul, li{
+            display: flex;
+            text-decoration: none;
+            margin-left: 205px;
+            /* align-items: flex-start; */
+        }
+        li{
+            /* background-color: red; */
+            padding: 15px;
+            cursor: pointer;
+            
+        }
+        li:hover{
+            padding-bottom: 60px;
+            padding-top: 60px;
+            background-color: red;
+            border-bottom-left-radius: 15px;
+            border-bottom-right-radius: 15px;
+            transition-duration: 0.5s;
+        }
+        a:hover{
+        }
+        a{
+            /* position: absolute; */
+            text-decoration: none;
+            color: rgb(255, 255, 255);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <ul>
+            <li><a href="">Home</a></li>
+            <li><a href="">About</a></li>
+            <li><a href="">Services</a></li>
+            <li><a href="">Contact</a></li>
+        </ul>
+    </div>
+</body>
+</html>
